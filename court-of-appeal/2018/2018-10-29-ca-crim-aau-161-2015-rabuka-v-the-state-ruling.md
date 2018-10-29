@@ -1,0 +1,68 @@
+---
+court: "Court of Appeal of Fiji"
+date: 2018-10-29
+number: "AAU 161 of 2015"
+url: "https://judiciary.gov.fj/wp-content/uploads/2020/09/29.10.18-CA-Crim-AAU-161.2015-Rabuka-v-The-State-Ruling.pdf"
+source: "Fiji Judiciary, judgments (judiciary.gov.fj)"
+page: "https://judiciary.gov.fj/judgments/29-10-18-ca-crim-aau-161-2015-rabuka-v-the-state-ruling/"
+date_from: "document title"
+text_source: "text by OCR (Tesseract 5.4, tessdata_fast, eng, 300 dpi) of the scanned PDF the court publishes (no text layer)"
+---
+
+# CA Crim – AAU 161.2015 – Rabuka v The State – Ruling
+
+IN THE COURT OF APPEAL, FIJI
+ON_APPEAL FROM _ THE HIGH COURT OF FIJI
+
+CRIMINAL APPEAL AAU 161 OF 2015
+(High Court HAC 17 of 2015)
+
+BETWEEN : TOMASI RABUKA
+Appellant
+AND : THE STATE
+Respondent
+Coram ; Calanchini P
+Chandra JA
+Counsel : Mr M Fesaitu for the Appellant
+Mr S Vodokisolomone for the Respondent
+Date of Hearing : 26 September 2018
+Date of Ruling : 29 October 2018
+RULING
+
+Calanchini P
+
+[1] On his own plea of guilty in the High Court the appellant was convicted on one count of
+cultivating an illicit drug. On 27 August 2015 the appellant was sentenced to 9 years
+
+imprisonment with a non-parole term of 6 years.
+
+[2] The Appellant subsequently filed a notice of appeal against sentence that was out of time
+by about 1 month. On 11 May 2018 the Appellant filed an application to abandon his
+
+appeal against sentence pursuant to Rule 39 of the Court of Appeal Rules.
+
+[3] In accordance with the decision of the Supreme Court in Masirewa —v- The State (CAV
+14 of 2008; 17 August 2010) the application to abandon the appeal was listed for hearing
+before the Court of Appeal. At the hearing the appellant confirmed that his decision to
+abandon the appeal was made voluntarily. He confirmed that he had received legal
+advice and that he understood the consequences in the event that his application were
+
+granted. He stated that he accepted his sentence.
+
+[4] Under the circumstances the application to abandon the appeal against sentence is granted
+
+and the appeal is dismissed.
+
+Chandra JA
+[5] I agree.
+Order:
+
+Appeals against sentence is dismissed.
+
+Hon Mr Justice W. D. Calanchini
+PRESIDENT, COURT OF APPEAL
+
+PY ack LE pace, mail
+
+Hon Mr Justice S Chandra
+JUSTICE OF APPEAL
