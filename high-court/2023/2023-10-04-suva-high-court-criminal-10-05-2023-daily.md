@@ -1,0 +1,255 @@
+---
+court: "High Court of Fiji"
+date: 2023-10-04
+number: "HAC 313 of 2020"
+url: "https://judiciary.gov.fj/wp-content/uploads/2023/10/Suva-High-Court-Criminal-10-05-2023_Daily.pdf"
+source: "Fiji Judiciary, judgments (judiciary.gov.fj)"
+division: "criminal"
+page: "https://judiciary.gov.fj/judgments/suva-high-court-criminal-10-05-2023_daily/"
+date_from: "date posted on the site"
+---
+
+# Suva High Court Criminal 10 05 2023 – Daily
+
+1
+IN THE HIGH COURT OF FIJI AT SUVA CRIMINALCAUSE LIST
+THURSDAY 05TH OCTOBER, 2023.
+
+BEFORE THE HON. MR. JUSTICE GOUNDAR IN HIGH COURT ROOM NO. 2 AT 10.00AM
+
+CONTINUATION OF TRIAL
+
+1. HAC 313/2020 STATE
+
+-V-
+
+1. MIKAELE LAWANIYAVI
+
+(DPP)
+
+2. ISIKELI TAWAKE LAGIBALAVU
+
+3.JOSATEKI RABULA
+
+(ACC.1 NIUDAMU LAW)
+
+(ACC.2 K.S. LAW)
+
+(ACC.3 LEGAL AID)
+
+……………………………………………………………………………………………………………………………………………………………………………………………………
+
+BEFORE THE HON. MR. JUSTICE RAJASINGHE
+
+IN HIGH COURT ROOM NO. 3 AT 9.30AM
+
+MENTION
+
+1. HAA 23/2023
+
+STATE (DPP)
+
+-V-
+
+WAISEA DIRABICI
+
+(IN PERSON)
+
+2. HAM 249/2023
+
+STATE
+
+-V-
+
+SULIASI TAMANALEVU
+
+(DPP)
+
+(LEGAL AID)
+
+……………………………………………………………………………………………………………………………………………………………………………………………………
+
+BEFORE THE HON. JUSTICE DR. KUMARAGE
+
+IN HIGH COURT ROOM NO.1 AT 9.30AM
+
+MENTION
+
+1. HAC 280/2023
+
+STATE (DPP)
+
+-V-
+
+MARITINA DOGO
+
+(IN PERSON)
+
+2. HAC 251/2023
+
+STATE (DPP)
+
+-V-
+
+EMOSI TABUASEI
+
+(LEGAL AID)
+
+3. HAC 273/2023
+
+STATE (DPP)
+
+-V-
+
+SAKEASI OSE
+
+(IN PERSON)
+
+4. HAC 167/2022
+
+STATE (DPP)
+
+-V-
+
+MOHAMMED Z. SADDIQUE
+
+(IQBAL KHAN & ASS.)
+
+5. HAC 221/2022 FIRST CALL
+
+STATE (DPP)
+
+-V-
+
+ESEKAIA NAWELE
+
+(MIQ LAWYERS)
+
+6. HAC 294/2023
+
+STATE (DPP)
+
+-V-
+
+E.R.V.
+
+(IN PERSON)
+
+CLOSING SUBMISSION AT 2.30PM
+
+7. HAC 49/2022
+
+STATE
+
+-V-
+
+1. TUPOU WAQABACA
+
+(DPP)
+
+2. SENIJIELI PUAMAU
+
+(ACC. 1-2 LEGAL AID)
+
+…………………………………………………………………………………………………………………………………………………………………………………………………………
+
+AT
+
+2
+
+BEFORE THE HON. MR.JUSTICE KULATUNGA IN HIGH COURT ROOM NO.10 AT 10.00AM
+
+MENTION
+
+1. HAC 129/2023 STATE
+
+-V-
+
+1. ERONI LEONE
+
+(DPP)
+
+2. TEVITA RACULE
+
+(ACC.1 RAIKANIKODA & ASS.)
+
+(ACC. 2 LEGAL AID)
+
+…………………………………………………………………………………………………………………………………………………………………………………………………………
+
+BEFORE THE HON. MR. JUSTICE BULAMAINAIVALU
+
+IN HIGH COURT ROOM NO. 10 AT 10.00AM
+
+CONTINUATION OF TRIAL AT 9.00AM
+
+1. HAC 376/2022
+
+STATE (DPP)
+
+-V-
+
+NEERAJ LAL
+
+(LEGAL AID)
+
+SENTENCING
+
+2. HAC 207/2023
+
+STATE (DPP)
+
+-V-
+
+STEVEN BEVERLY
+
+(LEGAL AID)
+
+3. HAC 185/2023
+
+STATE (DPP)
+
+-V-
+
+ARTHUR LOCKINGTON
+
+(LEGAL AID)
+
+HEARING
+
+4. HAC 131/2021 STATE (DPP)
+MENTION
+
+-V-
+
+1. JIKOSAYA TOGA LESIKIGAU
+
+2. WILISONI LAGI
+
+3.VATEITEI S. ULUIVITI
+
+4.PITA ANILOVONA
+
+(ACC. 1& 4 IN PERSON)
+
+(ACC. 2-3 LEGAL AID)
+
+5. HAC
+
+231/2022 STATE
+
+-V-
+
+PAULIASI VATUNILABA
+
+(DPP)
+
+(LEGAL AID)
+
+THE END
+
+[NOTE: SUBJECT TO SUPPLEMENTARY CAUSE LIST]
+
+www.judiciary.gov.fj
+
+AT
