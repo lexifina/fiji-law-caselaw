@@ -1,0 +1,214 @@
+---
+court: "High Court of Fiji"
+date: 2024-07-01
+number: "HAC 19 of 2024"
+url: "https://judiciary.gov.fj/wp-content/uploads/2024/07/Suva-High-Court-Criminal-07-02-2024_Daily.pdf"
+source: "Fiji Judiciary, judgments (judiciary.gov.fj)"
+division: "criminal"
+page: "https://judiciary.gov.fj/judgments/suva-high-court-criminal-07-02-2024_daily/"
+date_from: "date posted on the site"
+---
+
+# Suva High Court Criminal 07 02 2024 – Daily
+
+1
+
+IN THE HIGH COURT OF FIJI AT SUVA CRIMINAL CAUSE LIST
+TUESDAY 02ND JULY, 2024.
+
+BEFORE THE HON. MR. JUSTICE RAJAISINGHE IN HIGH COURT ROOM NO. 3 AT 9.30AM
+
+MENTION AT 9.00AM
+
+1. HAC 19/2024 MENTION
+
+STATE (DPP)
+
+-V-
+
+JOSEVATA KURULALA
+
+(LEGAL AID)
+
+2. HAC 116/2024
+
+STATE (DPP)
+
+-V-
+
+EMOSI TIKOICINA
+
+(LEGAL AID)
+
+3. HAC 165/2024
+
+STATE
+
+-V-
+
+WAQA FUNAKI
+
+(DPP)
+
+(IN PERSON)
+
+…………………………………………………………………………………………………………………………………………………………………………………………………….
+
+BEFORE THE HON. MR. JUSTICE RATUVILI
+
+IN HIGH COURT ROOM NO. 1 AT 9.30AM
+
+SENTENCE
+
+1. HAC 216/2023 MENTION
+
+STATE (DPP)
+
+-V-
+
+VELEKI BULICOKOCOKO
+
+(LEGAL AID)
+
+2. HAC 45/2024 FIRST CALL
+
+STATE (DPP)
+
+-V-
+
+YOGESHWAR PRASAD
+
+(AMRIT CHAND LAWYERS)
+
+3. HAC 180/2024
+
+STATE
+
+-V-
+
+JIUTA LEVU VOSAVAKADUA
+
+(DPP)
+
+(IN PERSON)
+
+……………………………………………………………………………………………………………………………………………………………………………………………………
+
+BEFORE THE HON. MR. JUSTICE BULAMAINAIVALU
+
+IN HIGH COURT ROOM NO. 10 AT 10.00AM
+
+SENTENCE
+
+1. HAC 290/2023 HEARING
+
+STATE (DPP)
+
+-V-
+
+1. NOA DIANISAISAIKULA
+
+2. P.K.T.
+
+(ACC. 1 LEGAL AID)
+
+(JUV. 2 LEGAL AID)
+
+2. HAM 125/2024
+
+ADRIU WEKABOTO -V(LEGAL AID)
+
+STATE (DPP)
+
+PRE TRIAL CONFERENCE
+
+3. HAC 262/2023
+
+STATE (DPP)
+
+-V-
+
+SEMI LEVA NABOTONIVANUA
+
+(LEGAL AID)
+
+AT
+
+2
+
+4. HAC 74/2022 MENTION
+
+STATE (DPP)
+
+-V-
+
+TUPOU CAKACAKA NAKAILE
+
+(LEGAL AID)
+
+5. HAC 210/2023
+
+STATE (DPP)
+
+-V-
+
+EVENERI TABUA
+
+(LEGAL AID)
+
+6. HAC 40/2024 FIRST CALL
+
+STATE (DPP)
+
+-V-
+
+ADRIU WEKABOTO
+
+(LEGAL AID)
+
+7. HAC 181/2024
+
+STATE
+
+-V-
+
+SETAREKI WAQA
+
+(DPP)
+
+(IN PERSON)
+
+………………………………………………………………………………………………………………………………………………………………………………………………………
+
+BEFORE THE HON. MR. JUSTICE TUIQEREQERE
+
+IN HIGH COURT ROOM NO. 2 AT 10.00AM
+
+VOIR DIRE TRIAL
+
+1. HAC 190/2021
+
+STATE (DPP)
+
+-V-
+
+NOELI JACK TAMANIKAISAWA
+
+(LEGAL AID)
+
+PRE TRIAL CONFERENCE
+
+2. HAC 399/2022
+
+STATE (DPP)
+
+-V-
+
+ISIMELI BURUA RADRAVU
+
+(LEGAL AID)
+
+THE END [NOTE: SUBJECT TO SUPPLEMENTARY CAUSE LIST]
+www.judiciary.gov.fj
+
+AT
