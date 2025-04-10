@@ -1,0 +1,25 @@
+---
+court: "Supreme Court of Fiji"
+date: 2025-04-10
+number: "CBV 21 of 2024"
+url: "https://judiciary.gov.fj/wp-content/uploads/2025/04/Supreme-Court-04-11-2025_Daily.pdf"
+source: "Fiji Judiciary, judgments (judiciary.gov.fj)"
+page: "https://judiciary.gov.fj/judgments/supreme-court-04-11-2025_daily/"
+date_from: "date posted on the site"
+---
+
+# Supreme Court 04 11 2025 – Daily
+
+IN THE SUPREME COURT OF FIJI
+FULL COURT HEARING CAUSELIST FRIDAY 11TH APRIL 2025
+
+BEFORE THE HON. JUDGE OF THE SUPREME COURT – MR. JUSTICE GATES, BEFORE THE HON. JUDGE OF THE SUPREME COURT – MR. JUSTICE KEITH, AND BEFORE THE. HON JUDGE OF THE SUPREME COURT – MR. JUSTICE ARNOLD AT 9.30AM IN COURT NO. 1, OLD PARLIAMENT COMPLEX, VEIUTO.
+
+CBV 0021/24
+
+BAADAL PRASAD SHARMA
+[IN PERSON]
+-vs1. AARADHYA KASHVI SHARMA 2. VINESHNI MANI DASS 3. ALPANA DARSHIKA KUMAR 4. THE REGISTRAR OF TITLES 5. THE ATTORNEY GENERAL OF FIJI
+[1ST -3RD RESP- LEGAL AID COMMISSION] [4TH – 5TH RESP- AG’S CHAMBERS]
+
+……………………………………………………………..…THE END………………………………………………….……… [NOTE: SUBJECT TO DAILY CAUSELIST]
