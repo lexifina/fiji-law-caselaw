@@ -1,0 +1,8 @@
+Lexifina's arrangement of this repository (its layout, file headers, commit records, indexes and tools) is dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+
+The decisions are official texts of the courts of the Republic of Fiji.
+
+- Fiji Judiciary (https://judiciary.gov.fj/judgments/): the Judiciary publishes its judgments free of charge for anyone to read. Its Terms and Conditions of Use (https://judiciary.gov.fj/terms-and-conditions-of-use/) concern its Online Services (court filing and payments) and say the information is sourced from the Judiciary and subject to copyright; they grant no licence for republication. The judgments are reproduced unchanged, as public court records, with the source PDF named in each file and commit (`url:` / `Source:`), for free, non-commercial public access.
+- PacLII (Pacific Islands Legal Information Institute, https://www.paclii.org/), where used: decisions taken from Internet Archive (web.archive.org) copies of PacLII's free-access pages, named in each file (`url:`). PacLII's own terms apply to its pages; the court texts are reproduced unchanged.
+
+Protected matters are left out (see README). Corrections or removal requests: open an issue.
